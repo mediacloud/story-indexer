@@ -12,17 +12,12 @@ exclude: |
   )$
 
 repos:
-  # re-resolve X.Y.latest tags to git hashes:
-  - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.12.3
-    hooks:
-      - id: uv-lock
-        args: [--upgrade-package, mc-deploy, --upgrade-package, mc-logging]
+  # re-resolve X.Y.latest tags to git hashes, refresh .venv
   - repo: local
     hooks:
-      - id: make-install
-        name: make install
-        entry: make install
+      - id: relock/install
+        name: make mc-relock install
+        entry: make mc-relock install
         language: system
         pass_filenames: false
         always_run: true
