@@ -1033,8 +1033,8 @@ wheels = [
 
 [[package]]
 name = "mc-deploy"
-version = "0.19.2"
-source = { git = "https://github.com/mediacloud/system-dev-ops?subdirectory=deploy%2Fmc-deploy&rev=mc-deploy-0.19.latest#c18ac70aa91068356e76de9496e197518d844ddf" }
+version = "0.19.5"
+source = { git = "https://github.com/mediacloud/system-dev-ops?subdirectory=deploy%2Fmc-deploy&rev=mc-deploy-0.19.latest#dbed468c1cf07b1967b4c7b73ac1188b7357bc80" }
 dependencies = [
     { name = "pyairtable" },
     { name = "python-dotenv" },

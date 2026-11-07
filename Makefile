@@ -1,6 +1,7 @@
 ROOT_DIR := $(shell dirname "$(realpath $(firstword $(MAKEFILE_LIST)))")
 
-# for uv .venv creation; also in Dockerfile, .pre-commit-config.yaml
+# for uv .venv creation
+# also in Dockerfile, pyproject.toml, .pre-commit-config.yaml:
 PYTHON=3.13
 
 # NOTE!! mypy now runs from uv .venv
