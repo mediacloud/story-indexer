@@ -16,8 +16,8 @@ repos:
   - repo: local
     hooks:
       - id: relock/install
-        name: make mc-relock install
-        entry: make mc-relock install
+        name: make relock install
+        entry: make relock install
         language: system
         pass_filenames: false
         always_run: true

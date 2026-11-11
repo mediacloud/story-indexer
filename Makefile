@@ -31,9 +31,9 @@ clean:
 requirements uv.lock: pyproject.toml
 	uv lock
 
-## update mediacloud private package .latest git hashes
-mc-relock: uv.lock
-	uv lock `awk '/https:\/\/github.com\/mediacloud\// { print }' pyproject.toml | sed -e 's/^ *"/--upgrade-package /' -e 's/ *@.*//'`
+## update requirements (run from pre-commit)
+relock:
+	uv lock --upgrade `awk '/https:\/\/github.com\/mediacloud\// { print }' pyproject.toml | sed -e 's/^ *"/--upgrade-package /' -e 's/ *@.*//'`
 
 ## update .pre-commit-config.yaml
 update-pre-commit:
