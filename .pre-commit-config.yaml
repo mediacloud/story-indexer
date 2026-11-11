@@ -12,7 +12,7 @@ exclude: |
   )$
 
 repos:
-  # re-resolve X.Y.latest tags to git hashes, refresh .venv
+  # upgrade requirements, refresh .venv
   - repo: local
     hooks:
       - id: relock/install
