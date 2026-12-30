@@ -300,6 +300,9 @@ class StoryIndexerDeploy(DockerDeploy):
             self.settings_add("QUEUER_TYPE", "rss-queuer")  # name of run- script
             if args.input_files:
                 arch_suffix = "rss"
+
+            if self.is_prod():
+                self.settings_add("IMPORTER_REPLICAS", "3")
         else:
             # moved infrequently used code out of the way:
             arch_suffix = self.deploy_default_settings_flavors(args, importer_args)
